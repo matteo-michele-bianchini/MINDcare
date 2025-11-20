@@ -13,3 +13,14 @@ Il seguente comando funziona solo se non ci sono spazi nei percorsi:
 .\index.ps1 .\test\Export.xls .\test\DistintaIT-EN.csv .\test\
 ```
 
+# Troubleshooting
+
+.\filesManager\src\index.ps1
+cannot be loaded because running scripts is disabled on this system. For more information, see about_Execution_Policies
+at https:/go.microsoft.com/fwlink/?LinkID=135170.
+
+Works for current session only
+
+```bash
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
