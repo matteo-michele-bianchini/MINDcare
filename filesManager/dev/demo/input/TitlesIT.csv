@@ -1,0 +1,371 @@
++Q/350|Morsettiera
++Q/0|Foglio del titolo / copertina:
++Q/0A1|Sommario delle pagine:
++Q/0A2|Sommario delle pagine:
++Q/0A3|Sommario delle pagine:
++Q/0A4|Sommario delle pagine:
++Q/0A5|Sommario delle pagine:
++Q/0A6|Sommario delle pagine:
++Q/00_Inf_PRG|ELENCO MODIFICHE
++Q/1|ALIMENTAZIONE MACCHINA
++Q/2|ALIMENTAZIONE MACCHINA
++Q/3|CIRCUITO DI SICUREZZA
++Q/4|ALIMENTAZIONE AUSILIARI 24V C.C.
++Q/5|CIRCUITO AUSILIARIO
++Q/6|RAFFREDDAMENTO QUADRO
++Q/7|COLLEGAMENTO PROFINET
++Q/7a|COLLEGAMENTO ETHERNET
++Q/8|COLLEGAMENTO PROFIBUS
++Q/9|CIRCUITO AUSILIARIO QUADRO
++Q/10|INTERFACCIA OPERATORE
++Q/11|CIRCUITO DI SICUREZZA
++Q/12|CIRCUITO DI SICUREZZA
++Q/13|CIRCUITO DI SICUREZZA
++Q/14|ALIMENTAZIONE MOTORI BRUSHLESS
++Q/15|ALIMENTAZIONE MOTORI BRUSHLESS
++Q/16|CIRCUITO AUSILIARIO PLC QUADRO
++Q/17|CIRCUITO AUSILIARIO QUADRO
++Q/18|CIRCUITO AUSILIARIO PLC QUADRO
++Q/19|CIRCUITO AUSILIARIO PLC QUADRO
++Q/20|SALDATURE FORMATRICE
++Q/21|SALDATURE FORMATRICE
++Q/22|TRAINO FORMATO FORMATRICE
++Q/23|TRAINO POSTERIORE FORMATRICE
++Q/24|TRAINO SALDATURA FONDO
++Q/25|SALDATURA FONDO FORMATRICE
++Q/26|GUIDA FORMATO
++Q/27|ALLINEATORE MATERIALE
++Q/28|TRAINO BOBINA FORMATRICE
++Q/29|CIRCUITO AUSILIARIO FORMATRICE
++Q/30|PULSANTIERA FORMATRICE
++Q/31|POMPA VUOTO CINGHIOLI
++Q/33|MARCATORE
++Q/35|CIRCUITO AUSILIARIO PLC
++Q/36|CIRCUITO AUSILIARIO PLC
++Q/37|SINCRONIZZATORE TRASPORTATORE
++Q/39|CIRCUITO AUSILIARIO FORMATRICE
++Q/40|RISALDATURA FONDO
++Q/41|PRESALDATURA
++Q/42|PISTA VIBRANTE TRASPORTATORE
++Q/43|MOTORE RISALDATURA FONDO
++Q/44|APERTURA SECCHIELLI TRASPORTATORE
++Q/45|SQUADRATURA SACCHETTO
++Q/46|PRESALDATURA
++Q/47|APERTURA SACCHETTI
++Q/48|CATENA TRASPORTATORE
++Q/49|TRAVERSA TRASPORTATORE
++Q/51|REGOLAZIONE TRAVERSA TRASPORTATORE
++Q/52|CIRCUITO AUSILIARIO TRASPORTATORE
++Q/53|CIRCUITO AUSILIARIO TRASPORTATORE
++Q/54|CIRCUITO AUSILIARIO TRASPORTATORE
++Q/55|ASPIRATORE PRODOTTO
++Q/56|CIRCUITO AUSILIARIO TRASPORTATORE
++Q/57|CIRCUITO AUSILIARIO TRASPORTATORE
++Q/58|PUMP FEEDER
++Q/60|AGITATORE PRODOTTO
++Q/63|COCLEE SGROSSATURA
++Q/64|COCLEE FINITURA
++Q/65|CELLE DI CARICO
++Q/66|CELLE DI CARICO
++Q/67|LIVELLO PRODOTTO IN TRAMOGGIA
++Q/69|CIRCUITO AUSILIARIO PLC SPINGITORE
++Q/70|ROTAZIONE CAMPANE
++Q/71|REGOLAZIONE FONDO CAMPANA - ROTAZIONE TESTE
++Q/72|VALVOLA PROPORZIONALE
++Q/73|CIRCUITO AUSILIARIO CONDIZIONATRICE
++Q/74|CIRCUITO AUSILIARIO CONDIZIONATRICE
++Q/75|CIRCUITO AUSILIARIO CONDIZIONATRICE
++Q/77|POMPA VUOTO TESTA 1
++Q/78|POMPA VUOTO TESTA 2
++Q/79|MOTORE GUIDA MOBILE ESTRATTORE
++Q/80|MOTORI ESTRATTORE
++Q/81|CIRCUITO AUSILIARIO ESTRATTORE
++Q/82|CIRCUITO AUSILARIO ESTRATTORE
++Q/83|CATENA SPINGITORE
++Q/84|REGOLAZIONE TRAVERSA SPINGITORE
++Q/87|CIRCUITO AUSILIARIO SPINGITORE
++Q/88|RISALDATURA SPINGITORE
++Q/89|RISALDATURA SPINGITORE
++Q/96|PULSANTIERA SPINGITORE
++Q/97|NASTRINO AUSILIARIO
++Q/98|SCARTO SACCHETTO MOLLE
++Q/100|PULSANTIERA PRINCIPALE
++Q/101|CIRCUITO AUSILIARIO
++Q/102|PANNELLATURA
++Q/103|PANNELLATURA
++Q/106|CIRCUITO AUSILIARIO
++Q/107|CIRCUITO AUSILIARIO PLC TESTE 1-2
++Q/110|SALDATURE TESTA 1
++Q/111|SALDATURE TESTA 2
++Q/115|CIRCUITO AUSILIARIO TESTE VUOTO
++Q/120|ELETTROVALVOLE TESTA VUOTO 1
++Q/121|ELETTROVALVOLE TESTA VUOTO 2
++Q/130|CONTROLLO PESO
++Q/140b|COLLETTORE-L0037845
++Q/140b1|COLLETTORE-L0037845
++Q/140c|COLLETTORE-L0037845
++Q/140c1|COLLETTORE-L0037845
++Q/140d|COLLETTORE-L0037845
++Q/140d1|COLLETTORE-L0037845
++Q/170|CABLAGGIO NODI I/O
++Q/180|TOPOGRAFIE PIASTRE
++Q/181|TOPOGRAFIA PORTA
++Q/182|TOPOGRAFIA LATI QUADRO
++Q/183|TOPOGRAFIA TETTO QUADRO
++Q/184|TOPOGRAFIA SCATOLA TESTA
++Q/186|TOPOGRAFIA
++Q/187|TOPOGRAFIA INTERFACCIA OPERATORE
++Q/188|TOPOGRAFIA INTERFACCE FORMATRICE - CONDIZIONATRICE
++Q/189|MODULI FORMATRICE
++Q/190|MODULI SVOLGIMENTO BOBINE
++Q/191|MODULI TRASPORTATORE
++Q/192|MODULI SPINGITORE
++Q/193|MODULI TESTA
++Q/195|Pannellatura
++Q/196|Definizioni connettori
++Q/197|FLANGE PASSAGGIO CAVI MOTORI BR
++Q/198|COMPLETAMENTO DISTINTA
++Q/199|COMPLETAMENTO DISTINTA
++Q/200|Lista degli elementi funzionali:=+Q-B660<>=+Q-B5220
++Q/201|Lista degli elementi funzionali:=+Q-B5220<>=+Q-B6660
++Q/202|Lista degli elementi funzionali:=+Q-B6700<>=+Q-B9780
++Q/203|Lista degli elementi funzionali:=+Q-B9780<>=+Q-BOX19902-CAV
++Q/204|Lista degli elementi funzionali:=+Q-BOX19902-CAV<>=+Q-E1450
++Q/205|Lista degli elementi funzionali:=+Q-E1450<>=+Q-E1671
++Q/206|Lista degli elementi funzionali:=+Q-E1672<>=+Q-E1834
++Q/207|Lista degli elementi funzionali:=+Q-E1840<>=+Q-E3521
++Q/208|Lista degli elementi funzionali:=+Q-E3531<>=+Q-E5721
++Q/209|Lista degli elementi funzionali:=+Q-E5721<>=+Q-E6931
++Q/210|Lista degli elementi funzionali:=+Q-E6932<>=+Q-E10701
++Q/211|Lista degli elementi funzionali:=+Q-E10701<>=+Q-FA140
++Q/212|Lista degli elementi funzionali:=+Q-FA200<>=+Q-HL181
++Q/213|Lista degli elementi funzionali:=+Q-HL10620<>=+Q-KA1130
++Q/214|Lista degli elementi funzionali:=+Q-KA1140<>=+Q-KA8870
++Q/215|Lista degli elementi funzionali:=+Q-KA11010<>=+Q-M2822
++Q/216|Lista degli elementi funzionali:=+Q-M3100<>=+Q-M7060
++Q/217|Lista degli elementi funzionali:=+Q-M7100<>=+Q-QF430
++Q/218|Lista degli elementi funzionali:=+Q-QF440<>=+Q-QM610
++Q/219|Lista degli elementi funzionali:=+Q-QM610<>=+Q-R8830
++Q/220|Lista degli elementi funzionali:=+Q-R8850<>=+Q-SA10040
++Q/221|Lista degli elementi funzionali:=+Q-SA10040<>=+Q-SB3050
++Q/222|Lista degli elementi funzionali:=+Q-SB3050<>=+Q-SB7330
++Q/223|Lista degli elementi funzionali:=+Q-SB7330<>=+Q-SB10030
++Q/224|Lista degli elementi funzionali:=+Q-SB10030<>=+Q-SQ2770
++Q/225|Lista degli elementi funzionali:=+Q-SQ2770<>=+Q-SQ5320
++Q/226|Lista degli elementi funzionali:=+Q-SQ5320<>=+Q-SQ7110
++Q/227|Lista degli elementi funzionali:=+Q-SQ7120<>=+Q-SQ7452
++Q/228|Lista degli elementi funzionali:=+Q-SQ7460<>=+Q-SQ8220
++Q/229|Lista degli elementi funzionali:=+Q-SQ8220<>=+Q-SQ10281
++Q/230|Lista degli elementi funzionali:=+Q-SQ10281<>=+Q-SQ11531
++Q/231|Lista degli elementi funzionali:=+Q-SQ11531<>=+Q-TC8870
++Q/232|Lista degli elementi funzionali:=+Q-TC8870<>=+Q-U1050
++Q/233|Lista degli elementi funzionali:=+Q-U1460<>=+Q-U3100
++Q/234|Lista degli elementi funzionali:=+Q-U3320<>=+Q-U10202
++Q/235|Lista degli elementi funzionali:=+Q-U10211<>=+Q-U10272
++Q/236|Lista degli elementi funzionali:=+Q-U10282<>=+Q-U10363
++Q/237|Lista degli elementi funzionali:=+Q-U10364<>=+Q-XG
++Q/238|Lista degli elementi funzionali:=+Q-XM80<>=+Q-YV3920
++Q/239|Lista degli elementi funzionali:=+Q-YV3921<>=+Q-Z2710
++Q/240|Lista degli elementi funzionali:=+Q-Z2730<>=+Q-Z8400
++Q/300|Diagramma PLC : =+Q-E1410 - =+Q-E1410
++Q/301|Diagramma PLC : =+Q-E1410 - =+Q-E1410 : =+Q-E1420 - =+Q-E1420
++Q/302|Diagramma PLC : =+Q-E1420 - =+Q-E1420
++Q/303|Diagramma PLC : =+Q-E1430 - =+Q-E1430
++Q/304|Diagramma PLC : =+Q-E1430 - =+Q-E1430 : =+Q-E1440 - =+Q-E1440
++Q/305|Diagramma PLC : =+Q-E1440 - =+Q-E1440
++Q/306|Diagramma PLC : =+Q-E1450 - =+Q-E1450
++Q/307|Diagramma PLC : =+Q-E1450 - =+Q-E1450
++Q/313|Diagramma PLC : =+Q-E1630 - =+Q-E1630
++Q/314|Diagramma PLC : =+Q-E1640 - =+Q-E1640 : =+Q-E1650 - =+Q-E1650 : =+Q-E1651 - =+Q-E1651
++Q/315|Diagramma PLC : =+Q-E1651 - =+Q-E1651 : =+Q-E1652 - =+Q-E1652 : =+Q-E1660 - =+Q-E1660
++Q/316|Diagramma PLC : =+Q-E1660 - =+Q-E1660 : =+Q-E1661 - =+Q-E1661 : =+Q-E1662 - =+Q-E1662
++Q/317|Diagramma PLC : =+Q-E1662 - =+Q-E1662 : =+Q-E1670 - =+Q-E1670 : =+Q-E1671 - =+Q-E1671
++Q/318|Diagramma PLC : =+Q-E1671 - =+Q-E1671 : =+Q-E1672 - =+Q-E1672 : =+Q-E1720 - =+Q-E1720
++Q/319|Diagramma PLC : =+Q-E1720 - =+Q-E1720
++Q/320|Diagramma PLC : =+Q-E1720 - =+Q-E1720
++Q/321|Diagramma PLC : =+Q-E1720 - =+Q-E1720
++Q/322|Diagramma PLC : =+Q-E1800 - =+Q-E1800 : =+Q-E1801 - =+Q-E1801
++Q/323|Diagramma PLC : =+Q-E1801 - =+Q-E1801 : =+Q-E1810 - =+Q-E1810
++Q/338|Diagramma PLC : =+Q-E3552 - =+Q-E3552
++Q/339|Diagramma PLC : =+Q-E3552 - =+Q-E3552 : =+Q-E3571 - =+Q-E3571
++Q/340|Diagramma PLC : =+Q-E3571 - =+Q-E3571 : =+Q-E3620 - =+Q-E3620
++Q/341|Diagramma PLC : =+Q-E3620 - =+Q-E3620
++Q/342|Diagramma PLC : =+Q-E3620 - =+Q-E3620 : =+Q-E3650 - =+Q-E3650
++Q/343|Diagramma PLC : =+Q-E3650 - =+Q-E3650
++Q/344|Diagramma PLC : =+Q-E3650 - =+Q-E3650
++Q/346|Diagramma PLC : =+Q-E3680 - =+Q-E3680
++Q/347|Diagramma PLC : =+Q-E3680 - =+Q-E3680
++Q/348|Diagramma PLC : =+Q-E3680 - =+Q-E3680 : =+Q-E5711 - =+Q-E5711
++Q/349|Diagramma PLC : =+Q-E5711 - =+Q-E5711
++Q/350|Diagramma PLC : =+Q-E5711 - =+Q-E5711 : =+Q-E5721 - =+Q-E5721
++Q/351|Diagramma PLC : =+Q-E5721 - =+Q-E5721
++Q/352|Diagramma PLC : =+Q-E5721 - =+Q-E5721
++Q/353|Diagramma PLC : =+Q-E5741 - =+Q-E5741
++Q/354|Diagramma PLC : =+Q-E5741 - =+Q-E5741 : =+Q-E5742 - =+Q-E5742
++Q/355|Diagramma PLC : =+Q-E5742 - =+Q-E5742 : =+Q-E5751 - =+Q-E5751
++Q/356|Diagramma PLC : =+Q-E5751 - =+Q-E5751 : =+Q-E6901 - =+Q-E6901 : =+Q-E6921 - =+Q-E6921
++Q/357|Diagramma PLC : =+Q-E6921 - =+Q-E6921
++Q/358|Diagramma PLC : =+Q-E6921 - =+Q-E6921
++Q/359|Diagramma PLC : =+Q-E6921 - =+Q-E6921 : =+Q-E6931 - =+Q-E6931
++Q/360|Diagramma PLC : =+Q-E6931 - =+Q-E6931
++Q/361|Diagramma PLC : =+Q-E6931 - =+Q-E6931 : =+Q-E6932 - =+Q-E6932
++Q/362|Diagramma PLC : =+Q-E6932 - =+Q-E6932 : =+Q-E6943 - =+Q-E6943
++Q/363|Diagramma PLC : =+Q-E6943 - =+Q-E6943 : =+Q-E6952 - =+Q-E6952
++Q/364|Diagramma PLC : =+Q-E6953 - =+Q-E6953
++Q/365|Diagramma PLC : =+Q-E6953 - =+Q-E6953 : =+Q-E6971 - =+Q-E6971
++Q/366|Diagramma PLC : =+Q-E6971 - =+Q-E6971
++Q/367|Diagramma PLC : =+Q-E6971 - =+Q-E6971 : =+Q-E10701 - =+Q-E10701
++Q/368|Diagramma PLC : =+Q-E10701 - =+Q-E10701 : =+Q-E10732 - =+Q-E10732
++Q/369|Diagramma PLC : =+Q-E10732 - =+Q-E10732
++Q/370|Diagramma PLC : =+Q-E10732 - =+Q-E10732 : =+Q-E10741 - =+Q-E10741
++Q/371|Diagramma PLC : =+Q-E10741 - =+Q-E10741 : =+Q-E10751 - =+Q-E10751
++Q/372|Diagramma PLC : =+Q-E10751 - =+Q-E10751 : =+Q-E10752 - =+Q-E10752
++Q/373|Diagramma PLC : =+Q-E10752 - =+Q-E10752
++Q/374|Diagramma PLC : =+Q-GV180 - =+Q-GV180 : =+Q-GV185 - =+Q-GV185
++Q/375|Diagramma PLC : =+Q-GV185 - =+Q-GV185
++Q/376|Diagramma PLC : =+Q-GV260 - =+Q-GV260 : =+Q-GV271 - =+Q-GV271
++Q/377|Diagramma PLC : =+Q-GV271 - =+Q-GV271 : =+Q-GV321 - =+Q-GV321
++Q/378|Diagramma PLC : =+Q-GV321 - =+Q-GV321 : =+Q-GV370 - =+Q-GV370
++Q/379|Diagramma PLC : =+Q-GV421 - =+Q-GV421 : =+Q-U76 - =+Q-U76 : =+Q-U701 - =+Q-U701
++Q/381|Diagramma PLC : =+Q-E6952 - =+Q-E6952
++Q/383|Diagramma PLC : =+Q-EB16 - =+Q-EB16 : =+Q-EB17 - =+Q-EB17 : =+Q-EB18 - =+Q-EB18 : =+Q-GS1450 - =+Q-GS1450
++Q/400|Schema morsetti:=+Q-XQ01(1-PE) :=+Q-XQ05(1-3) :=+Q-XQ20(1-4) :=+Q-XQ21(1-19)
++Q/401|Schema morsetti:=+Q-XQ21(20-20) :=+Q-XQ70(1-PE) :=+Q-XQ71(1-10) :=+Q-XQ80(1-PE) :=+Q-XQ81(1-11)
++Q/402|Schema morsetti:=+Q-XQ81(12-PE) :=+Q-XQ83(1-PE) :=+Q-XQ84(1-PE) :=+Q-XQ99(1-PE) :=+Q-XQ101(1-12) :=+Q-XQ102(1-9)
++Q/403|Schema morsetti:=+Q-XQ102(10-12) :=+Q-XQ103(1-8) :=+Q-XQ140(1-4) :=+Q-XQ141(2-23) :=+Q-XQ173(1-PE)
++Q/404|Schema morsetti:=+Q-XQ174(1-PE) :=+Q-XQ180(1-4) :=+Q-XQ181(1-4) :=+Q-XQ189(1-PE) :=+Q-XQ212(1-PE) :=+Q-XQ215(1-PE) :=+Q-XQ217(1-1)
++Q/405|Schema morsetti:=+Q-XQ220(1-4) :=+Q-XQ221(1-23) :=+Q-XQ301(1-4) :=+Q-XQ400(1-18)
++Q/410|Schema morsetti:=+Q-X22(1-3) :=+Q-X32A(1-5) :=+Q-X35A(1-5) :=+Q-X141A(2-26) :=+Q-XQ22(1-3) :=+Q-XQ104(1-4)
++Q/413|Schema morsetti:=+Q-X20B(1-4) :=+Q-X21B(1-20) :=+Q-X212A(1-PE) :=+Q-X220B(1-4)
++Q/414|Schema morsetti:=+Q-X221B(1-23) :=+Q-X400B(1-18) :=+Q-X81B(1-15)
++Q/415|Schema morsetti:=+Q-X81B(16-23)
++Q/418|Schema morsetti:=+Q-X82(1-PE) :=+Q-X85(1-PE) :=+Q-X140A(1-4) :=+Q-XM80(1-PE)
++Q/450|Sommario morsettiere:
++Q/451|Sommario morsettiere:
++Q/460|Sommario connettori
++Q/461|Sommario connettori
++Q/462|Sommario connettori
++Q/463|Sommario connettori
++Q/500|Schema allacciamento cavi:W01
++Q/501|Schema connettori:X81A
++Q/700|I/O PLC
++Q/701|I/O PLC
++Q/702|I/O PLC
++Q/710|I/O PLC
++Q/720|I/O PLC
++Q/740|I/O PLC
++Q/741|I/O PLC
++Q/742|I/O PLC
++Q/1000|
++Q/1001|
++Q/2000|Sommario cavi:
++Q/2001|Sommario cavi:
++Q/2002|Sommario cavi:
++Q/2003|Sommario cavi:
++Q/2004|Sommario cavi:
++Q/2005|Sommario cavi:
++Q/2006|Sommario cavi:
++Q/2007|Sommario cavi:
++Q/2008|Sommario cavi:
++Q/2026|Lista degli elementi funzionali:W01<>W78A
++Q/2027|Lista degli elementi funzionali:W80<>W216
++Q/2028|Lista degli elementi funzionali:W216<>W2430
++Q/2029|Lista degli elementi funzionali:W2430A<>W3350
++Q/2030|Lista degli elementi funzionali:W3750<>W4430A
++Q/2031|Lista degli elementi funzionali:W4450<>W5250
++Q/2032|Lista degli elementi funzionali:W5260<>W6430
++Q/2033|Lista degli elementi funzionali:W6430A<>W7431
++Q/2034|Lista degli elementi funzionali:W7442<>W8358A
++Q/2035|Lista degli elementi funzionali:W8359A<>W9820
++Q/2036|Lista degli elementi funzionali:W9821<>W104503
++Q/5001|CONNESSIONE QUADRO - MACCHINA
++Q/5002|CONNESSIONE QUADRO - MACCHINA
++Q/5003|CONNESSIONE QUADRO - MACCHINA
++Q/5004|CONNESSIONE QUADRO - MACCHINA
++Q/10002|
++PN/0|Titolo progetto
++PN/0-InfoPN_PRG|ELENCO MODIFICHE
++PN/0A|Sommario delle pagine:
++PN/0B|Sommario delle pagine:
++PN/1|FORMATRICE
++PN/4|FORMATRICE
++PN/5|FORMATRICE
++PN/6|FORMATRICE
++PN/7|FORMATRICE
++PN/10|TRASPORTATORE
++PN/11|TRASPORTATORE
++PN/12|TRASPORTATORE
++PN/13|TRASPORTATORE
++PN/14|TRASPORTATORE
++PN/15|TRASPORTATORE
++PN/17|TRASPORTATORE
++PN/18|TRASPORTATORE
++PN/20|CONDIZIONATRICE
++PN/21|CONDIZIONATRICE
++PN/24|CONDIZIONATRICE
++PN/25|CONDIZIONATRICE
++PN/26|CONDIZIONATRICE
++PN/27|CONDIZIONATRICE
++PN/29|TESTA
++PN/30|TESTA
++PN/31|TESTA
++PN/32|TESTA
++PN/33|TESTA
++PN/34|TESTA
++PN/35|TESTA
++PN/36|TESTA
++PN/37|TESTA
++PN/39|ESTRATTORE
++PN/40|ESTRATTORE
++PN/41|ESTRATTORE
++PN/42|ESTRATTORE
++PN/43|REFILO
++PN/49|TASTATORE SACCHETTO
++PN/50|SCARTO SACCHETTO
++PN/52|ALIMENTAZIONE ARIA
++PN/53|ALIMENTAZIONE ARIA
++PN/54|ALIMENTAZIONE ARIA
++PN/57|CAMPANE
++PN/187|Targhette
++PN/188|Circuito profinet
++PN/189|Nodo seriale elettrovalvole
++PN/200|Lista degli elementi funzionali:=+PN-A13<>=+PN-A157
++PN/201|Lista degli elementi funzionali:=+PN-A158<>=+PN-A344
++PN/202|Lista degli elementi funzionali:=+PN-A345<>=+PN-B11592
++PN/203|Lista degli elementi funzionali:=+PN-D305<>=+PN-GV260
++PN/204|Lista degli elementi funzionali:=+PN-GV260<>=+PN-GV421
++PN/205|Lista degli elementi funzionali:=+PN-GV421<>=+PN-RP12
++PN/206|Lista degli elementi funzionali:=+PN-RP12<>=+PN-U257
++PN/207|Lista degli elementi funzionali:=+PN-U257.1<>=+PN-V55
++PN/208|Lista degli elementi funzionali:=+PN-V55.1<>=+PN-V118.1
++PN/209|Lista degli elementi funzionali:=+PN-V121<>=+PN-V158
++PN/210|Lista degli elementi funzionali:=+PN-V158.1<>=+PN-V258
++PN/211|Lista degli elementi funzionali:=+PN-V259<>=+PN-V395
++PN/212|Lista degli elementi funzionali:=+PN-V395.1<>=+PN-VM5A
++PN/213|Lista degli elementi funzionali:=+PN-VM5A<>=+PN-YV256
++PN/214|Lista degli elementi funzionali:=+PN-YV257<>=+PN-YV3900.YV3951
++PN/215|Lista degli elementi funzionali:=+PN-YV3900.YV3951<>=+PN-YV3950
++PN/216|Lista degli elementi funzionali:=+PN-YV3960<>=+PN-YV8701
++PN/217|Lista degli elementi funzionali:=+PN-YV8711<>=+PN-Z61
++PN/218|Lista degli elementi funzionali:=+PN-Z61.1<>=+PN-Z256
++PN/219|Lista degli elementi funzionali:=+PN-Z257<>=+PN-Z590
++Q/324|Diagramma PLC : =+Q-E1811 - =+Q-E1811 : =+Q-E1812 - =+Q-E1812
++Q/325|Diagramma PLC : =+Q-E1812 - =+Q-E1812 : =+Q-E1813 - =+Q-E1813 : =+Q-E1820 - =+Q-E1820
++Q/326|Diagramma PLC : =+Q-E1820 - =+Q-E1820 : =+Q-E1821 - =+Q-E1821 : =+Q-E1830 - =+Q-E1830
++Q/327|Diagramma PLC : =+Q-E1830 - =+Q-E1830 : =+Q-E1831 - =+Q-E1831 : =+Q-E1832 - =+Q-E1832
++Q/328|Diagramma PLC : =+Q-E1832 - =+Q-E1832 : =+Q-E1833 - =+Q-E1833 : =+Q-E1834 - =+Q-E1834
++Q/329|Diagramma PLC : =+Q-E1840 - =+Q-E1840 : =+Q-E1841 - =+Q-E1841 : =+Q-E1850 - =+Q-E1850
++Q/330|Diagramma PLC : =+Q-E1850 - =+Q-E1850 : =+Q-E1860 - =+Q-E1860
++Q/331|Diagramma PLC : =+Q-E1860 - =+Q-E1860 : =+Q-E1861 - =+Q-E1861 : =+Q-E1862 - =+Q-E1862
++Q/332|Diagramma PLC : =+Q-E1863 - =+Q-E1863 : =+Q-E3500 - =+Q-E3500 : =+Q-E3521 - =+Q-E3521
++Q/333|Diagramma PLC : =+Q-E3521 - =+Q-E3521
++Q/334|Diagramma PLC : =+Q-E3521 - =+Q-E3521
++Q/335|Diagramma PLC : =+Q-E3521 - =+Q-E3521 : =+Q-E3531 - =+Q-E3531
++Q/336|Diagramma PLC : =+Q-E3531 - =+Q-E3531 : =+Q-E3541 - =+Q-E3541
++Q/337|Diagramma PLC : =+Q-E3541 - =+Q-E3541 : =+Q-E3551 - =+Q-E3551
++Q/407|Schema morsetti:=+Q-XQ217(2-3)
++Q/345|Diagramma PLC : =+Q-E3551 - =+Q-E3551
++Q/380|Diagramma PLC : =+Q-E6952 - =+Q-E6952
++Q/406|Schema morsetti:=+Q-XQ401(1-18) :=+Q-XQ402(1-17) :=+Q-XQ500(1-4)
++Q/411|Schema morsetti:=+Q-XQ303(1-8) :=+Q-XQ304(1-8) :=+Q-X71A(1-10) :=+Q-X01B(1-12)
++Q/412|Schema morsetti:=+Q-X01B(13-PE) :=+Q-X11(1-11)
